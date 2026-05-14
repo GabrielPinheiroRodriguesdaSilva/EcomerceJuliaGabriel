@@ -1,0 +1,79 @@
+.breadcrumb {
+  padding: 15px 40px;
+}
+
+.produtos {
+  padding: 20px 40px;
+  background: #f5f5f5;
+}
+
+.titulo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 220px;
+  height: 220px;
+  object-fit: contain;
+}
+
+.favorito {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  cursor: pointer;
+}
+
+.favorito:hover {
+  color: red;
+}
+
+.desconto {
+  position: absolute;
+  left: 15px;
+  top: 15px;
+  background: black;
+  color: white;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.card p {
+  font-size: 16px;
+}
+
+.card strong {
+  color: green;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+}

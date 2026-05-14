@@ -1,0 +1,17 @@
+.banner {
+  background: linear-gradient(to right, #000, #222);
+  color: yellow;
+  text-align: center;
+  padding: 40px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+.banner-box h2 {
+  font-size: 40px;
+  margin: 0;
+}
+
+.banner-box p {
+  font-size: 18px;
+}

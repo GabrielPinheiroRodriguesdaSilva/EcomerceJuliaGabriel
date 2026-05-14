@@ -1,0 +1,17 @@
+.footer {
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+  margin-top: 30px;
+}
+
+.footer h4 {
+  margin-bottom: 10px;
+}
+
+.footer p {
+  margin: 5px 0;
+  cursor: pointer;
+}
